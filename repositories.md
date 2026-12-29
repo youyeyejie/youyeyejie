@@ -62,7 +62,7 @@
 ---
 
 ## SJTU Course repositories
-
+### Undergraduate Courses
 ### CS1001 程序设计思想与方法
 > Course repository for CS1001 程序设计思想与方法（C++） (Programming Ideas and Methods) at Shanghai Jiao Tong University.
 - **Link**: [CS1001_2023-2024-1](https://github.com/youyeyejie/CS1001_2023-2024-1)
@@ -340,6 +340,12 @@
     - Assignments
     - CTF
 
+### NIS4344 计算机病毒原理及实践
+> Course repository for NIS4344 计算机病毒原理及实践 (Computer Virus Principles and Practice) at Shanghai Jiao Tong University.
+- **Link**: [NIS4344_2026-2027-1](https://github.com/youyeyejie/NIS4344_2026-2027-1)
+- **Tags**:
+    - C
+
 ### PHY 大学物理
 > Course repository for PHY courses at Shanghai Jiao Tong University.
 > - PHY1251_2023-2024-1: 大学物理Ⅰ (University Physics Ⅰ)
@@ -350,27 +356,64 @@
     - Notes
     - Markdown
 
+### Postgraduate Courses
 ### MATH6005 矩阵理论
 > Course repository for MATH6005 矩阵理论 (Matrix Theory) at Shanghai Jiao Tong University.
-- **Link**: [MATH6005_2026-2027-1](https://github.com/youyeyejie/MATH6005_2026-2027-1) (Private)
+- **Link**: [MATH6005_2026-2027-1](https://github.com/youyeyejie/MATH6005_2026-2027-1)
+- **Tags**:
+    - Notes
+    - Markdown
 
 ### MATH6010 图与网络
 > Course repository for MATH6010 图与网络 (Graphs and Networks) at Shanghai Jiao Tong University.
-- **Link**: [MATH6010_2026-2027-1](https://github.com/youyeyejie/MATH6010_2026-2027-1) (Private)
+- **Link**: [MATH6010_2026-2027-1](https://github.com/youyeyejie/MATH6010_2026-2027-1)
 - **Tags**:
     - HTML
-
-### NIS4344 计算机病毒原理及实践
-> Course repository for NIS4344 计算机病毒原理及实践 (Computer Virus Principles and Practice) at Shanghai Jiao Tong University.
-- **Link**: [NIS4344_2026-2027-1](https://github.com/youyeyejie/NIS4344_2026-2027-1) (Private)
-- **Tags**:
-    - C
+    - Notes
+    - Markdown
 
 ### STAT6001 基础数理统计
 > Course repository for 基础数理统计 (Fundamentals of Mathematical Statistics) at Shanghai Jiao Tong University.
-- **Link**: [STAT6001_2026-2027-1](https://github.com/youyeyejie/STAT6001_2026-2027-1) (Private)
+- **Link**: [STAT6001_2026-2027-1](https://github.com/youyeyejie/STAT6001_2026-2027-1)
+- **Tags**:
+    - Notes
+    - Markdown
 
 ## Tool repositories
+### MacKit
+> A macOS utility suite with Finder cut and paste, window previews, Dock and Mission Control enhancements, live wallpapers, and lock screen widgets.
+- **Link**: [MacKit](https://github.com/youyeyejie/MacKit)
+- **Tags**:
+    - Swift
+
+### Raycast Extension for Dida365
+> A Raycast extension for Dida365 based on ctacta621’s extension, with Chinese support and options to edit and pin tasks.
+- **Link**: [RaycastExtention_dida365](https://github.com/youyeyejie/RaycastExtention_dida365)
+- **Tags**:
+    - TypeScript
+    - Raycast
+    - Tinycast
+
+### ShareMovieList
+> A shared movie watchlist for friends that runs without a backend.
+- **Link**: [ShareMovieList](https://github.com/youyeyejie/ShareMovieList)
+- **Tags**:
+    - JavaScript
+
+### SJTU PPT Skill
+> A Codex skill for creating native PowerPoint presentations with the Shanghai Jiao Tong University template.
+- **Link**: [SJTU-PPT-skill](https://github.com/youyeyejie/SJTU-PPT-skill)
+- **Tags**:
+    - Python
+    - PowerPoint
+
+### TodoSync
+> A fork that uses scheduled GitHub Actions to sync Canvas LMS assignments, quizzes, announcements, discussions, and notifications to Microsoft To Do.
+- **Link**: [TodoSync](https://github.com/youyeyejie/TodoSync)
+- **Tags**:
+    - C#
+    - GitHub Actions
+
 ### SJTU Exam Schedule to ICS Converter
 > A tool to convert SJTU exam schedule to ICS format.
 - **Link**: [SJTU-Exam-Schedule-to-ICS-Converter](https://github.com/youyeyejie/SJTU-Exam-Schedule-to-ICS-Converter)
@@ -394,39 +437,6 @@
 - **Link**: [AutoBackup](https://github.com/youyeyejie/AutoBackup)
 - **Tags**:
     - Python
-
-### MacKit
-> A macOS utility suite with Finder cut and paste, window previews, Dock and Mission Control enhancements, live wallpapers, and lock screen widgets.
-- **Link**: [MacKit](https://github.com/youyeyejie/MacKit)
-- **Tags**:
-    - Swift
-
-### Raycast Extension for Dida365
-> A Raycast extension for Dida365 based on ctacta621’s extension, with Chinese support and options to edit and pin tasks.
-- **Link**: [RaycastExtention_dida365](https://github.com/youyeyejie/RaycastExtention_dida365)
-- **Tags**:
-    - TypeScript
-    - Raycast
-
-### SJTU PPT Skill
-> A Codex skill for creating native PowerPoint presentations with the Shanghai Jiao Tong University template.
-- **Link**: [SJTU-PPT-skill](https://github.com/youyeyejie/SJTU-PPT-skill)
-- **Tags**:
-    - Python
-    - PowerPoint
-
-### TodoSync
-> A fork that uses scheduled GitHub Actions to sync Canvas LMS assignments, quizzes, announcements, discussions, and notifications to Microsoft To Do.
-- **Link**: [TodoSync](https://github.com/youyeyejie/TodoSync)
-- **Tags**:
-    - C#
-    - GitHub Actions
-
-### Edge Daily Dock
-> A tool for daily check-ins and gift code management for GLaDOS and iKuuu.
-- **Link**: [edge-daily-dock](https://github.com/youyeyejie/edge-daily-dock) (Private)
-- **Tags**:
-    - JavaScript
 
 ## Project repositories
 ### ExaGeoStatCPP
@@ -472,21 +482,15 @@
     - Python
     - MIA
 
-### ShareMovieList
-> A shared movie watchlist for friends that runs without a backend.
-- **Link**: [ShareMovieList](https://github.com/youyeyejie/ShareMovieList)
-- **Tags**:
-    - JavaScript
-
 ### Graduation Project
 > A repository for my graduation project.
-- **Link**: [GraduationProject](https://github.com/youyeyejie/GraduationProject) (Private)
+- **Link**: [GraduationProject](https://github.com/youyeyejie/GraduationProject)
 - **Tags**:
     - Python
 
 ### MIA Platform for CISCN
 > A competition project on evaluating training sample leakage in large language models.
-- **Link**: [MIA-Platform-for-CISCN](https://github.com/youyeyejie/MIA-Platform-for-CISCN) (Private)
+- **Link**: [MIA-Platform-for-CISCN](https://github.com/youyeyejie/MIA-Platform-for-CISCN)
 - **Tags**:
     - Python
     - MIA
