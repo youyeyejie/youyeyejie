@@ -59,8 +59,8 @@
     - [Tab-MIA](#tab-mia)
     - [SAMA-MIA](#sama-mia)
     - [WBC-MIA](#wbc-mia)
-    - [Graduation Project](#graduation-project)
     - [MIA Platform for CISCN](#mia-platform-for-ciscn)
+    - [Graduation Project](#graduation-project)
 - [Other repositories](#other-repositories)
     - [My Blog](#my-blog)
     - [My SJTU Course Notes](#my-sjtu-course-notes)
@@ -495,18 +495,18 @@
     - Python
     - MIA
 
-### Graduation Project
-> A repository for my graduation project.
-- **Link**: [GraduationProject](https://github.com/youyeyejie/GraduationProject)
-- **Tags**:
-    - Python
-
 ### MIA Platform for CISCN
 > A competition project on evaluating training sample leakage in large language models.
 - **Link**: [MIA-Platform-for-CISCN](https://github.com/youyeyejie/MIA-Platform-for-CISCN)
 - **Tags**:
     - Python
     - MIA
+
+### Graduation Project
+> A repository for my graduation project.
+- **Link**: [GraduationProject](https://github.com/youyeyejie/GraduationProject)
+- **Tags**:
+    - Python
 
 ## Other repositories
 ### My Blog
