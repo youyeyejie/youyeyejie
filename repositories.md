@@ -16,21 +16,21 @@
     - [NIS2301 网络空间安全及法律法规](#nis2301-网络空间安全及法律法规)
     - [NIS2331 计算机组成与系统结构](#nis2331-计算机组成与系统结构)
     - [NIS2332 嵌入式及FPGA实验](#nis2332-嵌入式及fpga实验)
-    - [NIS2333 信息安全数学基础Ⅰ](#nis2333-信息安全数学基础Ⅰ)
+    - [NIS2333 信息安全数学基础Ⅰ](#nis2333-信息安全数学基础ⅰ)
     - [NIS2334 操作系统原理](#nis2334-操作系统原理)
     - [NIS2336 编译原理](#nis2336-编译原理)
     - [NIS2337 信息论基础](#nis2337-信息论基础)
     - [NIS3301 系统安全](#nis3301-系统安全)
     - [NIS3302 信息安全科技创新](#nis3302-信息安全科技创新)
-    - [NIS3329 信息安全数学基础Ⅱ](#nis3329-信息安全数学基础Ⅱ)
+    - [NIS3329 信息安全数学基础Ⅱ](#nis3329-信息安全数学基础ⅱ)
     - [NIS3351 数据库原理及安全](#nis3351-数据库原理及安全)
-    - [NIS3352 现代密码学Ⅱ](#nis3352-现代密码学Ⅱ)
+    - [NIS3352 现代密码学Ⅱ](#nis3352-现代密码学ⅱ)
     - [NIS3353 人工智能安全技术](#nis3353-人工智能安全技术)
     - [NIS3355 算法（计算）复杂度分析](#nis3355-算法计算复杂度分析)
     - [NIS3356 信息内容安全](#nis3356-信息内容安全)
     - [NIS3363 机器学习](#nis3363-机器学习)
     - [NIS3364 计算机网络](#nis3364-计算机网络)
-    - [NIS3365 密码学基础Ⅰ](#nis3365-密码学基础ⅰ)
+    - [NIS3365 现代密码学Ⅰ](#nis3365-现代密码学ⅰ)
     - [NIS3366 项目管理与软件设计](#nis3366-项目管理与软件设计)
     - [NIS3368 安全模型开发及安全编程](#nis3368-安全模型开发及安全编程)
     - [NIS4307 人工智能导论](#nis4307-人工智能导论)
@@ -43,7 +43,7 @@
     - [Auto Backup](#auto-backup)
 - [Project repositories](#project-repositories)
     - [ExaGeoStatCPP](#exageostatcpp)
-    - [Gear Damage Analyse](#gear-damage-analyse)
+    - [Gear Damage Analysis](#gear-damage-analysis)
     - [Humanity Last Exam](#humanity-last-exam)
     - [Tab-MIA](#tab-mia)
     - [SAMA-MIA](#sama-mia)
@@ -55,7 +55,6 @@
     - [My Resume](#my-resume)
     - [My SJTU Semester Summary](#my-sjtu-semester-summary)
     - [Xflops](#xflops)
-    - [ExaGeoStatCPP](#exageostatcpp)
     - [Leetcode Hot 100](#leetcode-hot-100)
     - [Practise luogu](#practise-luogu)
     - [Practise For C++](#practise-for-c)
@@ -212,7 +211,7 @@
 
 ### NIS3301 系统安全
 > Course repository for NIS3301 系统安全 (System Security) at Shanghai Jiao Tong University.
-- **Link**: [NIS3301_2024-2025-3](https://github.com/youyeyejie/NIS3301_2025-2026-1)
+- **Link**: [NIS3301_2025-2026-1](https://github.com/youyeyejie/NIS3301_2025-2026-1)
 - **Tags**:
     - Projects
     - Python
@@ -236,8 +235,8 @@
 ### NIS3351 数据库原理及安全
 > Course repository for NIS3351 数据库原理及安全 (Database Principles and Security) at Shanghai Jiao Tong University.
 - **Link**:
-    - [NIS3351_2024-2025-3](https://github.com/youyeyejie/NIS3351_2025-2026-1)
-    - [NIS3351_SQLite_VecLite_Extension](https://github.com/youyeyejie/NIS3351_SQLite_VecLite_Extension/)
+    - [NIS3351_2025-2026-1](https://github.com/youyeyejie/NIS3351_2025-2026-1)
+    - [NIS3351_SQLite_VecLite_Extension](https://github.com/youyeyejie/NIS3351_SQLite_VecLite_Extension)
 - **Tags**:
     - Notes
     - Markdown
@@ -258,7 +257,7 @@
 ### NIS3355 算法（计算）复杂度分析
 > Course repository for NIS3355 算法（计算）复杂度分析 (Algorithm and Computational Complexity Analysis) at Shanghai Jiao Tong University.
 - **Link**:
-    - [NIS3355_2024-2025-1](https://github.com/youyeyejie/NIS3355_2025-2026-1)
+    - [NIS3355_2025-2026-1](https://github.com/youyeyejie/NIS3355_2025-2026-1)
     - [NIS3355_Simple_Paxos](https://github.com/youyeyejie/NIS3355_Simple_Paxos)
 - **Tags**:
     - Notes
@@ -351,6 +350,26 @@
     - Notes
     - Markdown
 
+### MATH6005 矩阵理论
+> Course repository for MATH6005 矩阵理论 (Matrix Theory) at Shanghai Jiao Tong University.
+- **Link**: [MATH6005_2026-2027-1](https://github.com/youyeyejie/MATH6005_2026-2027-1) (Private)
+
+### MATH6010 图与网络
+> Course repository for MATH6010 图与网络 (Graphs and Networks) at Shanghai Jiao Tong University.
+- **Link**: [MATH6010_2026-2027-1](https://github.com/youyeyejie/MATH6010_2026-2027-1) (Private)
+- **Tags**:
+    - HTML
+
+### NIS4344 计算机病毒原理及实践
+> Course repository for NIS4344 计算机病毒原理及实践 (Computer Virus Principles and Practice) at Shanghai Jiao Tong University.
+- **Link**: [NIS4344_2026-2027-1](https://github.com/youyeyejie/NIS4344_2026-2027-1) (Private)
+- **Tags**:
+    - C
+
+### STAT6001 基础数理统计
+> Course repository for 基础数理统计 (Fundamentals of Mathematical Statistics) at Shanghai Jiao Tong University.
+- **Link**: [STAT6001_2026-2027-1](https://github.com/youyeyejie/STAT6001_2026-2027-1) (Private)
+
 ## Tool repositories
 ### SJTU Exam Schedule to ICS Converter
 > A tool to convert SJTU exam schedule to ICS format.
@@ -376,6 +395,39 @@
 - **Tags**:
     - Python
 
+### MacKit
+> A macOS utility suite with Finder cut and paste, window previews, Dock and Mission Control enhancements, live wallpapers, and lock screen widgets.
+- **Link**: [MacKit](https://github.com/youyeyejie/MacKit)
+- **Tags**:
+    - Swift
+
+### Raycast Extension for Dida365
+> A Raycast extension for Dida365 based on ctacta621’s extension, with Chinese support and options to edit and pin tasks.
+- **Link**: [RaycastExtention_dida365](https://github.com/youyeyejie/RaycastExtention_dida365)
+- **Tags**:
+    - TypeScript
+    - Raycast
+
+### SJTU PPT Skill
+> A Codex skill for creating native PowerPoint presentations with the Shanghai Jiao Tong University template.
+- **Link**: [SJTU-PPT-skill](https://github.com/youyeyejie/SJTU-PPT-skill)
+- **Tags**:
+    - Python
+    - PowerPoint
+
+### TodoSync
+> A fork that uses scheduled GitHub Actions to sync Canvas LMS assignments, quizzes, announcements, discussions, and notifications to Microsoft To Do.
+- **Link**: [TodoSync](https://github.com/youyeyejie/TodoSync)
+- **Tags**:
+    - C#
+    - GitHub Actions
+
+### Edge Daily Dock
+> A tool for daily check-ins and gift code management for GLaDOS and iKuuu.
+- **Link**: [edge-daily-dock](https://github.com/youyeyejie/edge-daily-dock) (Private)
+- **Tags**:
+    - JavaScript
+
 ## Project repositories
 ### ExaGeoStatCPP
 > A repository for ExaGeoStatCPP in IndySCC25 ECE topic.
@@ -386,7 +438,7 @@
     - C++
     - report
 
-### Gear Damage Analyse
+### Gear Damage Analysis
 > A repository for gear damage analysis in Challenge Cup.
 - **Link**: [Gear-Damage-Analyse](https://github.com/youyeyejie/Gear-Damage-Analyse)
 - **Tags**:
@@ -420,6 +472,25 @@
     - Python
     - MIA
 
+### ShareMovieList
+> A shared movie watchlist for friends that runs without a backend.
+- **Link**: [ShareMovieList](https://github.com/youyeyejie/ShareMovieList)
+- **Tags**:
+    - JavaScript
+
+### Graduation Project
+> A repository for my graduation project.
+- **Link**: [GraduationProject](https://github.com/youyeyejie/GraduationProject) (Private)
+- **Tags**:
+    - Python
+
+### MIA Platform for CISCN
+> A competition project on evaluating training sample leakage in large language models.
+- **Link**: [MIA-Platform-for-CISCN](https://github.com/youyeyejie/MIA-Platform-for-CISCN) (Private)
+- **Tags**:
+    - Python
+    - MIA
+
 ## Other repositories
 ### My Blog
 > A repository for my blog.
@@ -427,7 +498,7 @@
     - [youyeyejie.github.io](https://github.com/youyeyejie/youyeyejie.github.io)
     - [Blog](https://github.com/youyeyejie/Blog)
     - [Blog_sourcecode](https://github.com/youyeyejie/Blog_sourcecode)
-- **Youyeyejie's Blog**: https://youyeyejie.github.io/Blog
+- **Youyeyejie's Blog**: https://youyeyejie.github.io/Blog/
 - **Tags**:
     - Blog
     - Hexo
@@ -436,7 +507,7 @@
 ### My SJTU Course Notes
 > A repository for my notes of SJTU courses.
 - **Link**: [SJTUnotes](https://github.com/youyeyejie/SJTUnotes)
-- **YYYJ's SJTU Course Notes**: https://github.com/youyeyejie/SJTUnotes/
+- **YYYJ's SJTU Course Notes**: https://youyeyejie.github.io/SJTUnotes/
 - **Tags**:
     - Notes
     - Markdown
