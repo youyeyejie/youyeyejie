@@ -36,6 +36,7 @@
         - [NIS3368 安全模型开发及安全编程](#nis3368-安全模型开发及安全编程)
         - [NIS4307 人工智能导论](#nis4307-人工智能导论)
         - [NIS4335 信息安全综合实践Ⅱ](#nis4335-信息安全综合实践ⅱ)
+        - [NIS4338 密码学前沿](#nis4338-密码学前沿)
         - [NIS4344 计算机病毒原理及实践](#nis4344-计算机病毒原理及实践)
         - [PHY 大学物理](#phy-大学物理)
     - [Postgraduate Courses](#postgraduate-courses)
@@ -352,6 +353,15 @@
 - **Tags**:
     - Assignments
     - CTF
+
+#### NIS4338 密码学前沿
+> Course repository for NIS4338 密码学前沿 (Frontiers of Cryptography) at Shanghai Jiao Tong University.
+- **Link**: [NIS4338_2026-2027-1](https://github.com/youyeyejie/NIS4338_2026-2027-1)
+- **Tags**:
+    - report
+    - \(\LaTeX\)
+    - Notes
+    - Markdown
 
 #### NIS4344 计算机病毒原理及实践
 > Course repository for NIS4344 计算机病毒原理及实践 (Computer Virus Principles and Practice) at Shanghai Jiao Tong University.
